@@ -1,0 +1,17 @@
+clareza,relevancia,precisao,completude,final,justificativa,metodo,pergunta
+9.0,10.0,8.0,9.0,8.0,"Resposta clara, completa e precisa sobre o que são os transformers. Apenas uma pequena sugestão de melhoria para a clareza da resposta.",rag_bm25,O que são transformers?
+9.0,10.0,8.0,9.0,8.0,"A resposta fornece uma definição clara e precisa de um modelo generativo, incluindo exemplos e aplicações. A explicação é completa e abrange diferentes áreas de aplicação.",rag_bm25,O que é um modelo generativo?
+8.0,9.0,7.0,6.0,8.0,"A resposta fornece uma boa explicação do conceito de RAG, mas poderia ser mais clara em alguns pontos e incluir exemplos mais concretos.",rag_bm25,Explique o que é RAG.
+9.0,10.0,9.0,8.0,9.0,"A resposta fornece uma definição clara e precisa de um embedding, explicando sua aplicação em processamento de linguagem natural e aprendizado de máquina. Além disso, ela oferece exemplos concretos para ilustrar a ideia, tornando-a mais compreensível.",rag_bm25,O que é um embedding?
+9.0,10.0,9.0,8.0,7.0,"A resposta fornece uma descrição clara e precisa dos transformers, incluindo suas principais características e aplicações. No entanto, a pontuação final é baixa devido à falta de objetividade e ao fato de que a resposta não responde diretamente à pergunta feita.",RAG_Simples,O que são transformers?
+8.0,9.0,7.0,9.0,8.0,"A resposta fornece uma visão geral completa sobre a IA geradora, modelos de linguagem grande e suas aplicações.",RAG_Simples,O que é um modelo generativo?
+8.0,6.0,9.0,7.0,5.0,"A resposta não fornece informações claras sobre o que é RAG, mas sugere que a pergunta pode ser melhor formulada para obter um resultado mais preciso.",RAG_Simples,Explique o que é RAG.
+9.0,10.0,8.0,9.0,9.0,"A resposta fornece uma definição clara e concisa de um embedding, explicando sua finalidade e como funciona. Além disso, ela inclui exemplos práticos para ilustrar a ideia.",RAG_Simples,O que é um embedding?
+8.0,9.0,7.0,6.0,8.0,"A resposta fornece uma boa explicação sobre o que são os Transformers, incluindo sua definição e como eles permitem a aplicação de técnicas de processamento de linguagem natural em problemas de visão computacional. No entanto, a completude da resposta poderia ser melhorada com mais exemplos práticos ou casos de uso.",LightRAG,O que são transformers?
+9.0,10.0,8.0,9.0,8.0,"A resposta fornece uma definição clara de um modelo generativo, explica a técnica por trás disso e apresenta exemplos e aplicações. A explicação é detalhada e fácil de entender.",LightRAG,O que é um modelo generativo?
+9.0,10.0,8.0,9.0,7.0,"Resposta clara e precisa, mas poderia ser mais completa.",LightRAG,Explique o que é RAG.
+9.0,10.0,8.0,9.0,8.0,"A resposta fornece uma explicação clara e precisa sobre o que é um embedding, incluindo suas aplicações em processamento de linguagem natural. A justificativa adicional sobre a importância dos embeddings no contexto da representação de texto é útil.",LightRAG,O que é um embedding?
+0.0,0.0,0.0,0.0,0.0,Erro ao interpretar saída.,Graph_RAG,O que são transformers?
+0.0,0.0,0.0,0.0,0.0,Erro ao interpretar saída.,Graph_RAG,O que é um modelo generativo?
+0.0,0.0,0.0,0.0,0.0,Erro ao interpretar saída.,Graph_RAG,Explique o que é RAG.
+0.0,0.0,0.0,0.0,0.0,Erro ao interpretar saída.,Graph_RAG,O que é um embedding?
