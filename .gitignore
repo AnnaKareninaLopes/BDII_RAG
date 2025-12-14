@@ -12,3 +12,4 @@ pip
 numpy
 faiss_index/
 chromadb)
+documentos
